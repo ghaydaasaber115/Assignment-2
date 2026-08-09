@@ -1,0 +1,554 @@
+/* Start Global CSS */
+* {
+  margin: 0%;
+  padding: 0%;
+}
+
+body {
+  font-family: system-ui;
+}
+
+img {
+  width: 100%;
+}
+
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+
+.clearfix {
+  clear: both;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+span,
+a {
+  display: inline-block;
+}
+
+ul {
+  list-style: none;
+}
+
+.title-h2 {
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 24px;
+  color: #000;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.title-p {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 28px;
+  color: #000;
+  text-align: center;
+  color: #4a5565;
+  width: 65%;
+  margin: auto;
+}
+/* End Global CSS */
+
+/* Start of hero section */
+.hero {
+  padding: 80px;
+  background: linear-gradient(to right, #fbfcfd, white);
+}
+.hero .container .hero-content {
+  float: left;
+  width: 50%;
+}
+
+.hero .container .hero-image {
+  float: right;
+  width: 50%;
+}
+
+.hero .hero-content h1 {
+  font-weight: 700;
+  font-size: 60px;
+  line-height: 75px;
+  margin-bottom: 24px;
+  width: 80%;
+}
+
+.hero .hero-content p {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 33px;
+  color: #4a5565;
+  margin-bottom: 32px;
+}
+
+.hero .hero-content .btn-start,
+.hero .hero-content .btn-learn {
+  padding: 16px 32px;
+  margin-right: 16px;
+  font-size: 18px;
+  line-height: 28px;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.hero .hero-content .btn-start {
+  background-color: black;
+  color: white;
+  border: 1.6px solid black;
+}
+
+.hero .hero-content .btn-learn {
+  background-color: white;
+  color: #364153;
+  border: 1.5px solid #d1d5dc;
+}
+
+.hero .hero-image img {
+  border-radius: 18px;
+}
+
+.hero .hero-image .hero-image-item {
+  padding: 28px 90px;
+  width: 65%;
+}
+/* End of hero section */
+
+/* Start of Why section */
+
+.why {
+  padding: 80px 24px;
+}
+
+.why-card {
+  float: left;
+  width: 26%;
+  text-align: center;
+  margin-top: 50px;
+  padding: 32px;
+  border-radius: 16px;
+  height: 190px;
+}
+
+.why-card.card-1,
+.why-card.card-2 {
+  margin-right: 30px;
+}
+
+.why-card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+  margin-bottom: 16px;
+}
+
+.why-card p {
+  color: #364153;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 23px;
+}
+
+.why-card.card-1 {
+  background-color: #dbeafe;
+  border: #bebdff solid 1px;
+}
+
+.why-card.card-2 {
+  background-color: #d0faf5;
+  border: #a4f4cf solid 1px;
+}
+
+.why-card.card-3 {
+  background-color: #f3e8ff;
+  border: #e9d4ff solid 1px;
+}
+
+.why .why-card .icon-1 {
+  background-color: #155dfc;
+  width: 23px;
+  padding: 23px;
+  border-radius: 10px;
+  margin: auto;
+  margin-bottom: 24px;
+}
+
+.why .why-card .icon-1 .icon-inner-1 {
+  background-color: white;
+  width: 25px;
+  height: 25px;
+  border-radius: 8px;
+}
+
+.why .why-card .icon-2 {
+  background-color: #009966;
+  width: 23px;
+  padding: 23px;
+  border-radius: 10px;
+  margin: auto;
+  margin-bottom: 24px;
+}
+
+.why .why-card .icon-2 .icon-inner-2 {
+  background-color: white;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+}
+
+.why .why-card .icon-3 {
+  background-color: #9810fa;
+  width: 23px;
+  padding: 23px;
+  border-radius: 10px;
+  margin: auto;
+  margin-bottom: 24px;
+}
+
+.why .why-card .icon-3 .icon-inner-3 {
+  background-color: white;
+  width: 25px;
+  height: 25px;
+  border-radius: 3px;
+}
+
+.more {
+  margin-top: 50px;
+}
+
+.more .more-img,
+.more .more-content {
+  float: left;
+  width: 47%;
+}
+
+.more .more-img img {
+  border-radius: 12px;
+}
+
+.more .more-content {
+  padding-left: 35px;
+}
+
+.more .more-content .more-details {
+  border-left: solid 4px black;
+  padding-left: 24px;
+  margin-bottom: 16px;
+}
+
+.more-content h3 {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 36px;
+  margin-bottom: 24px;
+}
+
+.more-content .more-details h4 {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+  margin-bottom: 8px;
+}
+
+.more-content .more-details p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #4a5565;
+}
+/* End of why section */
+
+/* Start of what section */
+.what {
+  padding: 80px 24px;
+  background-color: #f9fafb;
+}
+
+.what-card {
+  float: left;
+  width: 26%;
+  text-align: center;
+  margin-top: 50px;
+  padding: 32px;
+  border-radius: 16px;
+  height: 190px;
+}
+
+.what-card.card-1,
+.what-card.card-2 {
+  margin-right: 30px;
+}
+
+.what-card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+}
+
+.what-card p {
+  color: #364153;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: left;
+}
+
+.what-card.card-1 {
+  background-color: #eff6ff;
+  border: #bedbff solid 1px;
+}
+
+.what-card.card-2 {
+  background-color: #ecfdf5;
+  border: #a4f4cf solid 1px;
+}
+
+.what-card.card-3 {
+  background-color: #faf5ff;
+  border: #e9d4ff solid 1px;
+}
+
+.what .what-content .what-card .header {
+  margin-bottom: 24px;
+}
+
+.what .what-content .what-card .header .header-img {
+  float: left;
+  width: 20%;
+  margin-right: 16px;
+}
+
+.what .what-content .what-card .header .header-img img {
+  border-radius: 50%;
+}
+
+.what .what-content .what-card .header .header-name {
+  float: left;
+  width: 70%;
+  text-align: left;
+}
+
+.what .what-analytics {
+  background-color: #f1f5f9;
+  border: solid 1px #e2e8f0;
+  padding: 48px;
+  border-radius: 16px;
+  margin-top: 50px;
+  text-align: center;
+}
+
+.what .what-analytics .analytics-item {
+  float: left;
+  width: 23%;
+  margin-right: 2%;
+}
+.what .what-analytics .analytics-item h3 {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 40px;
+  margin-bottom: 8px;
+}
+
+.what .what-analytics .analytics-item p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color:#4a5565 ;
+}
+/* end of what section */
+
+/* Start of ready section */
+.ready{
+    padding: 80px 24px;
+}
+
+.ready form{
+    padding: 48px;
+    width: 70%;
+    margin: 50px auto 0;
+    background-color: #f9fafb;
+    border-radius: 16px;
+}
+
+.ready .form-item{
+    margin-bottom: 24px;
+}
+
+.ready .form-item label{
+    display: block;
+    margin-bottom: 12px;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 24px;
+    color: #364153;
+
+}
+
+.ready .ifirst{
+    float: left;
+    width: 48%;
+    margin-right: 4%;
+}
+
+.ready .ilast{
+     float: left;
+    width: 48%;
+}
+
+
+.ready .flast {
+    float: left;
+    width: 48%;
+}
+
+.ready .form-item input,
+.ready .form-item select,
+.ready .form-item textarea {
+    padding: 16px 24px;
+    border-radius: 8px;
+    border: solid 1px #ebe7eb;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #4a5565;
+    width: calc(100% - 50px);
+    background-color: #f9fafb;
+    font-family: system-ui;
+}
+
+.ready .form-item select {
+    width: 100%;
+}
+
+.ready .form-item textarea {
+    resize: none;
+}
+
+.ready button {
+    padding: 16px 32px;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 28px;
+    background-color: black;
+    color: white;
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    margin-bottom: 24px;
+}
+
+.ready .terms {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    color: #4a5565;
+    text-align: center;
+}
+
+/* End of ready section */
+
+/* Start of flooter section */
+.footer {
+    padding: 80px 24px;
+    background-color: #101828;
+    color: #fff;
+}
+
+.footer .footer-item-1 {
+    float: left;
+    width: 50%;
+    margin-right: 2%;
+}
+
+.footer .footer-item-2,
+.footer .footer-item-3 {
+    float: left;
+    width: 22%;
+}
+
+.footer .footer-item-1 h3 {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 36px;
+    margin-bottom: 16px;
+}
+
+.footer .footer-item-1 p {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 29px;
+    margin-bottom: 24px;
+    color: #99a1af;
+}
+
+.footer .footer-item-1 span a {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    margin-right: 24px;
+    color: #99a1af;
+}
+
+.footer .footer-item-2 h3,
+.footer .footer-item-3 h3 {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 28px;
+    margin-bottom: 16px;
+}
+
+.footer .footer-item-2 ul a {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #99a1af;
+    margin-bottom: 12px;
+}
+
+.footer .footer-item-3 h4 {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    margin-bottom: 4px;
+}
+
+.footer .footer-item-3 p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    margin-bottom: 12px;
+    color: #99a1af;
+}
+
+.footer-copyrights {
+    margin-top: 50px;
+    border-top: solid 1px #232d3e;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    color: #99a1af;
+    padding-top: 32px;
+}
+
+.footer-copyrights p {
+    float: left;
+    /* width: 50%; */
+}
+
+.footer-copyrights .privacy {
+    float: right;
+    /* margin-left: 24px; */
+    /* width: 50%; */
+}
+
+.footer-copyrights .privacy span {
+    margin-left: 24px;
+}
+
+/* End of flooter section */
